@@ -1,0 +1,19 @@
+---
+
+### 2. `requirements.txt`
+Includes a platform marker on `pysqlite3-binary` so it installs smoothly on both Linux (Colab/Streamlit Cloud) and macOS/Windows without throwing build errors.
+
+```txt
+streamlit
+torch
+transformers==4.44.2
+sentence-transformers
+langchain
+langchain-text-splitters
+langchain-community
+langchain-huggingface
+langchain-groq
+chromadb
+rank_bm25
+numpy
+pysqlite3-binary; sys_platform == "linux"
