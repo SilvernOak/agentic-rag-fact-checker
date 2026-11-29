@@ -28,6 +28,7 @@ User Claim + Uploaded Document (.txt)
   │      │                                                                │
   └──────┴────────────────────────────────────────────────────────────────┘
          └── NO  ──▶ Structured JSON Output (Verdict + Reasoning + Evidence)
+```
 
 ✨ Key Features
 Hybrid Search with Reciprocal Rank Fusion (RRF): Combines dense vector search (ChromaDB + all-MiniLM-L6-v2) with sparse lexical search (BM25Okapi) to eliminate "keyword blindness" on proper nouns, character aliases, and dates.
